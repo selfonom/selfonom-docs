@@ -15,3 +15,7 @@ Architecture and setup documentation for [Selfonom](https://selfonom.com), a mul
 | [selfonom-app](https://github.com/selfonom/selfonom-app) | Authenticated management app |
 | [selfonom-agent](https://github.com/selfonom/selfonom-agent) | Standalone agent dashboard template |
 | [selfonom-mockup-sandbox](https://github.com/selfonom/selfonom-mockup-sandbox) | UI mockup sandbox |
+
+## License
+
+[MIT](LICENSE)
